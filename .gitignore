@@ -1,0 +1,8 @@
+.ipynb_checkpoints/
+__pycache__/
+freelancer/
+*.docx
+*.xlsx
+*.xltx
+*.zip
+*.pdf
